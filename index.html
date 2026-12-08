@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chai &amp; Crumb Café | Ahmedabad</title>
+<meta name="description" content="Chai &amp; Crumb Café in Ahmedabad: fresh chai, coffee, baked goods and cosy evenings.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#home">Chai &amp; Crumb</a>
+  <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false">☰</button>
+  <nav id="nav">
+    <a href="#home">Home</a><a href="#about">About</a><a href="#menu">Menu</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section class="hero" id="home">
+  <p class="kicker">Ahmedabad · Since 2024</p>
+  <h1>Slow chai.<br>Fresh bakes.<br>Good company.</h1>
+  <p class="lead">A neighbourhood café for study breaks, catch-ups and quiet evenings.</p>
+  <div class="actions"><a class="btn" href="#menu">See the menu</a><a class="btn ghost" href="#contact">Plan a visit</a></div>
+</section>
+
+<section id="about" class="wrap two">
+  <img class="about-img" src="images/patio.jpg" alt="Outdoor seating at the café with wooden tables, tree-stump stools and string lights" loading="lazy">
+  <div>
+    <h2>Our story</h2>
+    <p>Chai &amp; Crumb started with a simple idea: a warm place where a cup of masala chai and a fresh-baked treat can make an ordinary afternoon better.</p>
+    <p>We brew in small batches, bake every morning, and keep the space calm enough to read, work or just talk.</p>
+    <ul class="facts"><li><b>Small-batch</b> chai &amp; coffee</li><li><b>Baked daily</b> in-house</li><li><b>Free Wi-Fi</b> &amp; study corners</li></ul>
+  </div>
+</section>
+
+<section id="menu" class="wrap">
+  <h2>Menu</h2>
+  <div class="tabs" id="tabs" role="tablist"></div>
+  <div class="grid" id="menu-grid"></div>
+</section>
+
+<section id="gallery" class="wrap">
+  <h2>Gallery</h2>
+  <div class="gallery">
+    <img class="g1" src="images/chai-pour.jpg" alt="Fresh chai being poured into clay cups" loading="lazy">
+    <img class="g2" src="images/cafe-interior.jpg" alt="Café interior with plants, wooden chairs and the counter" loading="lazy">
+    <img class="g3" src="images/patio.jpg" alt="Evening patio seating under string lights" loading="lazy">
+    <img class="g4" src="images/kettle.jpg" alt="Red kettle and a glass of masala chai" loading="lazy">
+  </div>
+</section>
+
+<section class="wrap">
+  <h2>What guests say</h2>
+  <div class="grid" id="reviews"></div>
+</section>
+
+<section id="contact" class="wrap two">
+  <div>
+    <h2>Visit or message us</h2>
+    <p class="info"><b>Address</b><br>12 Sample Lane, Navrangpura, Ahmedabad</p>
+    <p class="info"><b>Hours</b><br>Mon–Sun · 8:00 AM – 10:30 PM</p>
+    <p class="info"><b>Phone</b><br><a href="tel:+919876543210">+91 98765 43210</a></p>
+    <p class="info"><b>Instagram</b><br><a href="https://instagram.com/" target="_blank" rel="noopener">@chaiandcrumb</a></p>
+    <a class="btn ghost" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Navrangpura+Ahmedabad">Open in Maps</a>
+  </div>
+  <form id="form" novalidate>
+    <label for="f-name">Name</label><input id="f-name" required>
+    <label for="f-mail">Email</label><input id="f-mail" type="email" required>
+    <label for="f-msg">Message</label><textarea id="f-msg" rows="4" required placeholder="Table booking, party order or a question…"></textarea>
+    <p id="f-err" class="err" role="alert"></p>
+    <button class="btn" type="submit">Send message</button>
+  </form>
+</section>
+
+<footer>© 2026 Chai &amp; Crumb Café · Sample website built for a college project</footer>
+<script src="script.js"></script>
+</body>
+</html>
